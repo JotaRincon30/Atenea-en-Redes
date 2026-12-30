@@ -1,0 +1,617 @@
+red,pieza,fecha,formato,grupo,mencion_texto,mismo_periodo,tema,likes,comentarios,vistas,compartidos,guardados,tono_positivo,tono_pregunta,tono_reclamo_pagos,tono_critica,tono_otro
+Instagram,IG-000,2026-08-28,Reel,Resto,no,no,,312,0,749748,1,,0,0,0,0,0
+Instagram,IG-001,2026-08-28,Carrusel,Resto,no,no,,139,0,,,,0,0,0,0,0
+Instagram,IG-002,2026-08-29,Carrusel,Resto,no,no,,73,2,,,,1,0,0,0,0
+Instagram,IG-003,2026-08-29,Reel,Resto,sí,no,Mención #SomosE,370,5,20498,53,,1,0,0,0,2
+Instagram,IG-004,2026-08-29,Carrusel,Resto,no,no,,170,11,,,,0,0,6,0,1
+Instagram,IG-005,2026-08-30,Reel,Resto,no,no,,72,2,7173,6,,0,0,1,0,0
+Instagram,IG-006,2026-08-30,Foto,Resto,no,no,,12,0,,,,0,0,0,0,0
+Instagram,IG-007,2026-08-31,Foto,Resto,no,no,,30,0,,,,0,0,0,0,0
+Instagram,IG-008,2026-08-31,Reel,Resto,no,no,,423,6,21182,78,,2,1,0,0,0
+Instagram,IG-009,2026-08-31,Carrusel,Resto,no,no,,50,0,,,,0,0,0,0,0
+Instagram,IG-010,2026-09-01,Reel,Resto,no,no,,258,9,13704,110,,0,2,1,0,4
+Instagram,IG-011,2026-09-01,Foto,Resto,no,no,,16,0,,,,0,0,0,0,0
+Instagram,IG-012,2026-09-01,Foto,Resto,no,no,,104,2,,,,2,0,0,0,0
+Instagram,IG-013,2026-09-02,Reel,Resto,no,no,,45,2,5741,1,,0,1,0,0,0
+Instagram,IG-014,2026-09-02,Foto,Resto,no,no,,17,0,,,,0,0,0,0,0
+Instagram,IG-015,2026-09-03,Foto,Resto,no,no,,69,0,,,,0,0,0,0,0
+Instagram,IG-016,2026-09-03,Foto,Resto,no,no,,24,0,,,,0,0,0,0,0
+Instagram,IG-017,2026-09-03,Foto,Resto,no,no,,59,0,,,,0,0,0,0,0
+Instagram,IG-018,2026-09-03,Reel,Resto,sí,no,Lanzamiento: ¿Qué opinan de Somos E?,2645,47,86186,1192,,6,18,3,4,14
+Instagram,IG-019,2026-09-03,Reel,Resto,no,no,,96,4,5909,7,,2,0,0,0,1
+Instagram,IG-020,2026-09-04,Foto,Resto,no,no,,26,0,,,,0,0,0,0,0
+Instagram,IG-021,2026-09-04,Foto,Resto,no,no,,43,0,,,,0,0,0,0,0
+Instagram,IG-022,2026-09-05,Reel,Resto,no,no,,160,14,6520,2,,5,2,0,0,1
+Instagram,IG-023,2026-09-06,Reel,Resto,no,no,,61,2,5953,4,,1,0,0,0,0
+Instagram,IG-024,2026-09-07,Reel,Resto,no,no,,82,4,6937,7,,0,0,2,0,0
+Instagram,IG-025,2026-09-07,Foto,Resto,no,no,,138,2,,,,0,1,0,0,0
+Instagram,IG-026,2026-09-08,Foto,Resto,no,no,,30,2,,,,1,0,0,0,0
+Instagram,IG-027,2026-09-08,Reel,Resto,no,no,,102,4,8958,4,,2,0,0,0,0
+Instagram,IG-028,2026-09-08,Carrusel,Resto,no,no,Grado en la Universidad de La Sabana,1275,8,,,,1,1,0,0,2
+Instagram,IG-029,2026-09-08,Reel,Resto,no,no,,549,1,20205,14,,1,0,0,0,0
+Instagram,IG-030,2026-09-09,Foto,Resto,no,no,,234,1,,,,0,0,0,0,1
+Instagram,IG-031,2026-09-09,Reel,Resto,no,no,,62,5,6046,7,,0,1,0,0,1
+Instagram,IG-032,2026-09-09,Reel,Resto,no,no,,28,0,3970,0,,0,0,0,0,0
+Instagram,IG-033,2026-09-09,Reel,Resto,no,no,,67,0,5630,2,,0,0,0,0,0
+Instagram,IG-034,2026-09-10,Reel,Resto,no,no,,38,0,3933,3,,0,0,0,0,0
+Instagram,IG-035,2026-09-10,Carrusel,Resto,no,no,,775,2,,,,1,0,0,0,0
+Instagram,IG-036,2026-09-10,Foto,Resto,no,no,,52,0,,,,0,0,0,0,0
+Instagram,IG-037,2026-09-10,Carrusel,Resto,no,no,,35,0,,,,0,0,0,0,0
+Instagram,IG-038,2026-09-11,Foto,Resto,no,no,,77,4,,,,0,1,0,0,1
+Instagram,IG-039,2026-09-11,Carrusel,Resto,no,no,,89,6,,,,1,2,1,0,0
+Instagram,IG-040,2026-09-11,Carrusel,Resto,no,no,,64,3,,,,1,0,0,0,1
+Instagram,IG-041,2026-09-12,Carrusel,Resto,no,no,,64,2,,,,0,1,0,0,0
+Instagram,IG-042,2026-09-12,Carrusel,Resto,no,no,,160,0,,,,0,0,0,0,0
+Instagram,IG-043,2026-09-12,Reel,Resto,no,no,,181,6,8423,6,,2,0,0,0,1
+Instagram,IG-044,2026-09-13,Foto,Resto,no,no,,91,0,,,,0,0,0,0,0
+Instagram,IG-045,2026-09-13,Reel,Resto,no,no,,57,0,5079,6,,0,0,0,0,0
+Instagram,IG-046,2026-09-13,Foto,Resto,no,no,,39,2,,,,0,0,0,0,1
+Instagram,IG-047,2026-09-14,Reel,Resto,no,no,,360,22,17063,85,,4,3,0,0,7
+Instagram,IG-048,2026-09-15,Reel,Resto,no,no,,253,27,14147,16,,0,3,6,0,5
+Instagram,IG-049,2026-09-16,Reel,Resto,no,no,,291,14,21514,65,,2,1,0,0,5
+Instagram,IG-050,2026-09-16,Carrusel,Resto,no,no,,435,5,,,,2,0,1,0,0
+Instagram,IG-051,2026-09-16,Foto,Resto,no,no,,52,0,,,,0,0,0,0,0
+Instagram,IG-052,2026-09-17,Reel,Resto,no,no,,41,0,4848,2,,0,0,0,0,0
+Instagram,IG-053,2026-09-18,Foto,Resto,no,no,,95,12,,,,0,1,3,0,3
+Instagram,IG-054,2026-09-18,Foto,Resto,no,no,,24,0,,,,0,0,0,0,0
+Instagram,IG-055,2026-09-18,Carrusel,Resto,no,no,,200,4,,,,0,1,1,0,0
+Instagram,IG-056,2026-09-18,Reel,Resto,no,no,,49,7,5958,2,,1,1,1,0,1
+Instagram,IG-057,2026-09-19,Reel,Resto,no,no,,53,2,5808,0,,0,0,0,0,1
+Instagram,IG-058,2026-09-19,Reel,Resto,no,no,,55,4,8136,4,,1,1,0,0,0
+Instagram,IG-059,2026-09-20,Reel,Somos E,no,sí,Educación financiera,107,6,13006,21,,0,1,1,0,0
+Instagram,IG-060,2026-09-21,Carrusel,Resto,no,sí,,52,4,,,,0,0,2,0,0
+Instagram,IG-061,2026-09-21,Foto,Resto,no,sí,,863,81,,,,1,22,1,6,21
+Instagram,IG-062,2026-09-22,Foto,Resto,no,sí,,210,27,,,,0,9,2,0,3
+Instagram,IG-063,2026-09-22,Foto,Somos E,no,sí,Parche Casa Nasqua,156,4,,,,0,1,0,1,0
+Instagram,IG-064,2026-09-22,Foto,Resto,no,sí,Pago del apoyo económico: septiembre,1789,135,,,,5,25,18,4,29
+Instagram,IG-065,2026-09-22,Foto,Resto,no,sí,,27,0,,,,0,0,0,0,0
+Instagram,IG-066,2026-09-22,Carrusel,Resto,no,sí,,83,0,,,,0,0,0,0,0
+Instagram,IG-067,2026-09-22,Reel,Resto,no,sí,,292,25,13721,26,,3,2,2,1,5
+Instagram,IG-068,2026-09-23,Foto,Resto,no,sí,,228,18,,,,0,7,1,0,1
+Instagram,IG-069,2026-09-23,Carrusel,Resto,no,sí,,524,12,,,,3,4,0,2,0
+Instagram,IG-070,2026-09-23,Carrusel,Resto,no,sí,,461,14,,,,3,1,1,1,0
+Instagram,IG-071,2026-09-24,Foto,Resto,no,sí,,150,8,,,,1,3,0,0,0
+Instagram,IG-072,2026-09-24,Foto,Resto,no,sí,,74,0,,,,0,0,0,0,0
+Instagram,IG-073,2026-09-25,Foto,Resto,no,sí,,327,34,,,,1,12,2,0,3
+Instagram,IG-074,2026-09-25,Carrusel,Resto,sí,sí,Mención #SomosE,234,4,,,,0,0,0,0,1
+Instagram,IG-075,2026-09-26,Foto,Resto,no,sí,,171,18,,,,1,7,0,0,3
+Instagram,IG-076,2026-09-27,Foto,Resto,no,sí,,30,0,,,,0,0,0,0,0
+Instagram,IG-077,2026-09-27,Foto,Resto,no,sí,,466,33,,,,0,15,0,0,3
+Instagram,IG-078,2026-09-28,Foto,Resto,no,sí,,242,10,,,,0,3,2,0,0
+Instagram,IG-079,2026-09-28,Foto,Resto,no,sí,,335,19,,,,0,2,1,1,5
+Instagram,IG-080,2026-09-28,Reel,Resto,no,sí,,70,2,8666,8,,0,1,0,0,1
+Instagram,IG-081,2026-09-28,Carrusel,Resto,no,sí,,568,37,,,,10,5,0,0,3
+Instagram,IG-082,2026-09-29,Reel,Resto,no,sí,,96,0,9885,18,,0,0,0,0,0
+Instagram,IG-083,2026-09-29,Carrusel,Resto,no,sí,,159,0,,,,0,0,0,0,0
+Instagram,IG-084,2026-09-29,Foto,Resto,no,sí,,29,0,,,,0,0,0,0,0
+Instagram,IG-085,2026-09-30,Carrusel,Resto,no,sí,,278,12,,,,0,5,0,0,2
+Instagram,IG-086,2026-09-30,Foto,Resto,no,sí,,36,0,,,,0,0,0,0,0
+Instagram,IG-087,2026-09-30,Foto,Resto,no,sí,,61,10,,,,0,2,4,0,0
+Instagram,IG-088,2026-09-30,Reel,Resto,no,sí,,36,0,6715,0,,0,0,0,0,0
+Instagram,IG-089,2026-09-30,Foto,Resto,no,sí,,39,4,,,,0,1,0,0,2
+Instagram,IG-090,2026-10-01,Foto,Resto,no,sí,,30,0,,,,0,0,0,0,0
+Instagram,IG-091,2026-10-01,Carrusel,Resto,no,sí,,168,4,,,,0,1,1,0,0
+Instagram,IG-092,2026-10-02,Carrusel,Resto,no,sí,,517,27,,,,0,4,6,1,3
+Instagram,IG-093,2026-10-02,Reel,Resto,no,sí,,76,0,6699,3,,0,0,0,0,0
+Instagram,IG-094,2026-10-02,Reel,Resto,no,sí,,387,72,47246,90,,1,7,12,4,21
+Instagram,IG-095,2026-10-02,Foto,Resto,no,sí,,41,0,,,,0,0,0,0,0
+Instagram,IG-096,2026-10-02,Foto,Resto,no,sí,,149,0,,,,0,0,0,0,0
+Instagram,IG-097,2026-10-03,Foto,Resto,no,sí,,90,0,,,,0,0,0,0,0
+Instagram,IG-098,2026-10-03,Foto,Resto,no,sí,,65,0,,,,0,0,0,0,0
+Instagram,IG-099,2026-10-03,Carrusel,Resto,no,sí,,251,0,,,,0,0,0,0,0
+Instagram,IG-100,2026-10-04,Carrusel,Resto,no,sí,,389,72,,,,1,7,14,2,13
+Instagram,IG-101,2026-10-05,Reel,Resto,no,sí,,148,4,8793,20,,1,1,0,0,0
+Instagram,IG-102,2026-10-05,Foto,Resto,no,sí,,40,0,,,,0,0,0,0,0
+Instagram,IG-103,2026-10-06,Carrusel,Somos E,no,sí,Sorteo pases SOFA,1112,147,,,,29,11,0,1,81
+Instagram,IG-104,2026-10-06,Reel,Resto,no,sí,,506,13,24046,179,,1,3,2,0,1
+Instagram,IG-105,2026-10-07,Foto,Resto,no,sí,,232,6,,,,0,4,0,0,0
+Instagram,IG-106,2026-10-07,Foto,Resto,no,sí,,329,16,,,,0,2,0,0,4
+Instagram,IG-107,2026-10-08,Foto,Resto,no,sí,,121,6,,,,0,3,0,0,0
+Instagram,IG-108,2026-10-08,Foto,Resto,no,sí,,73,7,,,,1,1,0,0,2
+Instagram,IG-109,2026-10-08,Carrusel,Resto,no,sí,,93,0,,,,0,0,0,0,0
+Instagram,IG-110,2026-10-09,Foto,Resto,no,sí,,135,8,,,,0,1,1,0,2
+Instagram,IG-111,2026-10-09,Foto,Somos E,no,sí,Qué es Somos E,91,0,,,,0,0,0,0,0
+Instagram,IG-112,2026-10-09,Foto,Somos E,no,sí,Plan SOFA,266,4,,,,1,1,0,0,0
+Instagram,IG-113,2026-10-09,Foto,Resto,no,sí,,35,1,,,,0,0,0,0,1
+Instagram,IG-114,2026-10-09,Foto,Resto,no,sí,,22,0,,,,0,0,0,0,0
+Instagram,IG-115,2026-10-09,Carrusel,Resto,sí,sí,Mención #SomosE (Halloween),566,3,,,,1,0,0,0,1
+Instagram,IG-116,2026-10-10,Foto,Resto,no,sí,,171,31,,,,1,3,5,4,5
+Instagram,IG-117,2026-10-10,Carrusel,Resto,no,sí,,66,0,,,,0,0,0,0,0
+Instagram,IG-118,2026-10-10,Reel,Resto,no,sí,,179,3,10857,3,,0,0,0,0,2
+Instagram,IG-119,2026-10-10,Reel,Resto,no,sí,,250,30,26527,11,,2,4,7,4,6
+Instagram,IG-120,2026-10-10,Reel,Resto,no,sí,,251,32,21015,14,,14,8,0,3,4
+Instagram,IG-121,2026-10-11,Carrusel,Resto,no,sí,,434,131,,,,65,14,2,7,27
+Instagram,IG-122,2026-10-11,Foto,Resto,no,sí,,67,4,,,,0,0,0,0,2
+Instagram,IG-123,2026-10-11,Carrusel,Resto,no,sí,,68,0,,,,0,0,0,0,0
+Instagram,IG-124,2026-10-11,Reel,Resto,no,sí,,186,15,17134,16,,7,2,0,0,4
+Instagram,IG-125,2026-10-11,Foto,Somos E,no,sí,Pase Atenea,471,0,,,,0,0,0,0,0
+Instagram,IG-126,2026-10-12,Reel,Resto,no,sí,,283,19,11498,38,,2,5,4,0,3
+Instagram,IG-127,2026-10-12,Reel,Resto,no,sí,,378,3,51634,151,,0,1,0,0,2
+Instagram,IG-128,2026-10-12,Foto,Resto,no,sí,,56,4,,,,0,2,0,0,0
+Instagram,IG-129,2026-10-13,Foto,Somos E,no,sí,Caminos Compartidos,100,10,,,,0,2,3,0,0
+Instagram,IG-130,2026-10-13,Carrusel,Resto,no,sí,,271,16,,,,0,1,4,0,3
+Instagram,IG-131,2026-10-13,Carrusel,Resto,no,sí,,108,4,,,,0,0,1,0,1
+Instagram,IG-132,2026-10-13,Reel,Resto,no,sí,Convocatoria Roberto Zarama: becas doctorales,2255,96,88249,1573,,14,16,2,0,28
+Instagram,IG-133,2026-10-13,Foto,Resto,no,sí,,586,59,,,,1,20,0,3,12
+Instagram,IG-134,2026-10-14,Reel,Resto,no,sí,,51,4,6076,6,,1,0,0,0,1
+Instagram,IG-135,2026-10-14,Foto,Resto,no,sí,,895,106,,,,4,12,18,2,29
+Instagram,IG-136,2026-10-14,Reel,Resto,no,sí,,198,2,14379,136,,1,0,0,0,0
+Instagram,IG-137,2026-10-14,Reel,Resto,no,sí,,149,1,9584,6,,0,0,0,0,1
+Instagram,IG-138,2026-10-15,Reel,Resto,no,sí,,202,19,24477,49,,4,5,0,0,1
+Instagram,IG-139,2026-10-15,Foto,Somos E,no,sí,Fuerza Joven,63,0,,,,0,0,0,0,0
+Instagram,IG-140,2026-10-15,Carrusel,Resto,no,sí,,163,4,,,,0,3,0,0,0
+Instagram,IG-141,2026-10-16,Reel,Resto,no,sí,,97,4,7767,1,,0,1,0,0,1
+Instagram,IG-142,2026-10-16,Carrusel,Resto,no,sí,,110,5,,,,1,1,1,0,1
+Instagram,IG-143,2026-10-16,Reel,Resto,no,sí,,53,1,5515,4,,0,0,0,0,1
+Instagram,IG-144,2026-10-16,Foto,Resto,no,sí,,20,2,,,,0,1,0,0,0
+Instagram,IG-145,2026-10-16,Reel,Resto,no,sí,,65,0,6972,9,,0,0,0,0,0
+Instagram,IG-146,2026-10-17,Foto,Somos E,no,sí,El Parche,56,1,,,,0,0,0,1,0
+Instagram,IG-147,2026-10-17,Reel,Resto,no,sí,,39,0,4801,3,,0,0,0,0,0
+Instagram,IG-148,2026-10-17,Carrusel,Resto,no,sí,,437,7,,,,2,2,0,2,0
+Instagram,IG-149,2026-10-17,Foto,Resto,no,sí,,210,15,,,,0,7,0,0,3
+Instagram,IG-150,2026-10-18,Reel,Resto,no,sí,,30,0,6551,1,,0,0,0,0,0
+Instagram,IG-151,2026-10-18,Reel,Resto,no,sí,#AteneaEnMedios: más de 3.000 becas,1861,91,84364,1393,,3,22,4,8,16
+Instagram,IG-152,2026-10-19,Reel,Resto,no,sí,¿Ya sabes qué vas a estudiar en 2027?,1898,182,60847,1227,,15,48,4,11,33
+Instagram,IG-153,2026-10-19,Reel,Resto,no,sí,,240,18,13088,141,,0,5,2,3,3
+Instagram,IG-154,2026-10-19,Carrusel,Resto,no,sí,,437,6,,,,2,1,0,0,1
+Instagram,IG-155,2026-10-19,Foto,Somos E,no,sí,Del día 1 al título,158,35,,,,5,3,2,0,9
+Instagram,IG-156,2026-10-20,Reel,Resto,no,sí,,131,4,17070,10,,0,0,0,1,0
+Instagram,IG-157,2026-10-20,Carrusel,Resto,no,sí,,212,0,,,,0,0,0,0,0
+Instagram,IG-158,2026-10-20,Carrusel,Resto,no,sí,,478,15,,,,1,6,0,2,0
+Instagram,IG-159,2026-10-20,Carrusel,Resto,no,sí,Avance de pagos de apoyos de sostenimiento,2038,274,,,,16,62,53,10,33
+Instagram,IG-160,2026-10-20,Carrusel,Resto,no,sí,,113,3,,,,1,0,0,1,0
+Instagram,IG-161,2026-10-20,Carrusel,Resto,no,sí,,288,10,,,,1,4,0,0,2
+Instagram,IG-162,2026-10-21,Reel,Resto,no,sí,,68,0,6875,1,,0,0,0,0,0
+Instagram,IG-163,2026-10-21,Foto,Resto,no,sí,,140,5,,,,1,1,0,0,1
+Instagram,IG-164,2026-10-21,Foto,Somos E,no,sí,Aliados,124,5,,,,2,1,0,0,0
+Instagram,IG-165,2026-10-21,Carrusel,Resto,no,sí,,1261,21,,,,3,5,1,0,2
+Instagram,IG-166,2026-10-21,Carrusel,Resto,no,sí,,888,8,,,,1,0,0,0,0
+Instagram,IG-167,2026-10-21,Carrusel,Resto,no,sí,,184,18,,,,1,3,0,1,7
+Instagram,IG-168,2026-10-22,Reel,Resto,no,sí,,279,8,18629,60,,5,0,0,0,2
+Instagram,IG-169,2026-10-22,Foto,Resto,no,sí,,46,0,,,,0,0,0,0,0
+Instagram,IG-170,2026-10-22,Carrusel,Resto,no,sí,,195,0,,,,0,0,0,0,0
+Instagram,IG-171,2026-10-22,Reel,Resto,no,sí,,85,4,10018,1,,0,1,0,0,1
+Instagram,IG-172,2026-10-23,Foto,Somos E,no,sí,Ya formas parte,345,11,,,,0,0,1,1,1
+Instagram,IG-173,2026-10-23,Reel,Resto,no,sí,,296,16,20056,144,,2,5,0,1,1
+Instagram,IG-174,2026-10-23,Carrusel,Resto,no,sí,,150,0,,,,0,0,0,0,0
+Instagram,IG-175,2026-10-23,Carrusel,Resto,no,sí,,177,6,,,,1,1,0,0,0
+Instagram,IG-176,2026-10-24,Reel,Resto,no,sí,,122,14,13300,14,,0,2,0,0,1
+Instagram,IG-177,2026-10-24,Reel,Resto,no,sí,,131,0,16537,7,,0,0,0,0,0
+Instagram,IG-178,2026-10-24,Reel,Resto,no,sí,,119,0,12164,23,,0,0,0,0,0
+Instagram,IG-179,2026-10-25,Foto,Resto,no,sí,,190,8,,,,1,2,1,0,0
+Instagram,IG-180,2026-10-26,Reel,Resto,no,sí,,120,0,9212,15,,0,0,0,0,0
+Instagram,IG-181,2026-10-26,Reel,Resto,no,sí,,145,4,10179,21,,1,0,0,0,1
+Instagram,IG-182,2026-10-26,Carrusel,Resto,no,sí,,71,0,,,,0,0,0,0,0
+Instagram,IG-183,2026-10-27,Reel,Resto,no,sí,Ping pong con el director,646,58,45625,108,,2,12,3,0,2
+Instagram,IG-184,2026-10-27,Foto,Somos E,no,sí,Inglés Berlitz,348,19,,,,0,3,3,1,2
+Instagram,IG-185,2026-10-28,Foto,Resto,no,sí,,92,27,,,,0,0,9,0,2
+Instagram,IG-186,2026-10-28,Foto,Resto,no,sí,,138,9,,,,0,2,0,1,2
+Instagram,IG-187,2026-10-28,Foto,Resto,no,sí,,46,0,,,,0,0,0,0,0
+Instagram,IG-188,2026-10-28,Carrusel,Resto,no,sí,,139,3,,,,0,0,1,0,1
+Instagram,IG-189,2026-10-28,Reel,Resto,no,sí,,149,70,15243,36,,2,13,9,0,14
+Instagram,IG-190,2026-10-29,Foto,Resto,no,sí,,171,16,,,,0,0,3,1,1
+Instagram,IG-191,2026-10-29,Foto,Resto,no,sí,,43,0,,,,0,0,0,0,0
+Instagram,IG-192,2026-10-29,Reel,Resto,no,sí,,265,14,15900,136,,0,4,4,0,0
+Instagram,IG-193,2026-10-30,Foto,Resto,no,sí,,49,4,,,,1,0,0,0,1
+Instagram,IG-194,2026-10-30,Reel,Resto,no,sí,¿Qué se viene para Jóvenes a la E?,576,155,46425,92,,5,11,24,0,21
+Instagram,IG-195,2026-10-30,Reel,Resto,no,sí,,21,2,6896,1,,0,0,1,0,0
+Instagram,IG-196,2026-10-30,Foto,Resto,no,sí,,108,8,,,,0,4,1,1,1
+Instagram,IG-197,2026-10-31,Reel,Resto,no,sí,Quedan 9 convocatorias,872,85,109399,104,,2,3,4,3,12
+Instagram,IG-198,2026-11-01,Reel,Resto,no,sí,,545,96,39508,113,,5,12,10,2,7
+Instagram,IG-199,2026-11-02,Reel,Resto,no,sí,,194,75,16030,22,,1,2,2,0,0
+Instagram,IG-200,2026-11-03,Foto,Resto,no,sí,,128,47,,,,0,0,3,0,1
+Instagram,IG-201,2026-11-03,Foto,Resto,no,sí,,40,34,,,,0,1,6,0,0
+Instagram,IG-202,2026-11-03,Carrusel,Resto,no,sí,Aclaración sobre apoyos de sostenimiento,1084,291,,,,7,51,48,10,48
+Instagram,IG-203,2026-11-03,Reel,Resto,no,sí,,146,6,15001,21,,0,0,0,1,1
+Instagram,IG-204,2026-11-04,Foto,Resto,no,sí,,49,7,,,,0,4,0,0,0
+Instagram,IG-205,2026-11-04,Reel,Resto,no,sí,,75,5,9409,5,,1,0,0,0,1
+Instagram,IG-206,2026-11-04,Reel,Resto,no,sí,,377,118,18149,114,,7,7,7,5,16
+Instagram,IG-207,2026-11-04,Carrusel,Resto,sí,sí,Mención #SomosE (taller),120,0,,,,0,0,0,0,0
+Instagram,IG-208,2026-11-04,Carrusel,Resto,no,sí,,360,13,,,,5,3,0,0,2
+Instagram,IG-209,2026-11-05,Carrusel,Resto,no,sí,,470,9,,,,5,0,0,0,1
+Instagram,IG-210,2026-11-05,Carrusel,Resto,no,sí,,298,7,,,,2,1,1,0,0
+Instagram,IG-211,2026-11-06,Carrusel,Resto,no,sí,,641,9,,,,3,0,2,0,4
+Instagram,IG-212,2026-11-06,Foto,Resto,no,sí,,98,6,,,,1,2,0,0,0
+Instagram,IG-213,2026-11-07,Reel,Resto,no,sí,,380,25,29973,102,,0,2,0,3,8
+Instagram,IG-214,2026-11-07,Reel,Resto,no,sí,,130,14,14007,15,,0,2,3,1,0
+Instagram,IG-215,2026-11-07,Carrusel,Resto,no,sí,,85,0,,,,0,0,0,0,0
+Instagram,IG-216,2026-11-07,Foto,Resto,no,sí,,120,11,,,,0,1,0,2,4
+Instagram,IG-217,2026-11-08,Foto,Resto,no,sí,,385,50,,,,2,10,1,4,13
+Instagram,IG-218,2026-11-08,Carrusel,Resto,no,sí,,539,46,,,,0,11,2,2,11
+Instagram,IG-219,2026-11-08,Reel,Resto,no,sí,Convocatoria Jóvenes a la E: 3.000 cupos,17135,560,988126,4096,,25,45,9,12,54
+Instagram,IG-220,2026-11-09,Reel,Resto,no,sí,,105,7,10816,9,,0,2,0,0,3
+Instagram,IG-221,2026-11-09,Foto,Resto,no,sí,,118,11,,,,0,1,0,2,4
+Instagram,IG-222,2026-11-09,Carrusel,Resto,no,sí,Pagos: primer grupo de noviembre,1365,226,,,,2,39,63,12,48
+Instagram,IG-223,2026-11-09,Reel,Resto,no,sí,,30,0,6945,5,,0,0,0,0,0
+Instagram,IG-224,2026-11-09,Foto,Resto,no,sí,,466,11,,,,0,3,0,2,5
+Instagram,IG-225,2026-11-09,Reel,Resto,no,sí,,230,14,12293,75,,0,3,0,2,3
+Instagram,IG-226,2026-11-09,Foto,Resto,no,sí,,539,35,,,,2,1,6,1,9
+Instagram,IG-227,2026-11-09,Carrusel,Resto,no,sí,,250,9,,,,0,2,0,1,2
+Instagram,IG-228,2026-11-10,Foto,Resto,no,sí,,187,11,,,,0,2,0,0,0
+Instagram,IG-229,2026-11-10,Carrusel,Resto,no,sí,,285,7,,,,0,0,0,0,1
+Instagram,IG-230,2026-11-10,Foto,Resto,no,sí,,64,2,,,,0,1,0,0,0
+Instagram,IG-231,2026-11-10,Carrusel,Resto,no,sí,,1003,6,,,,3,0,0,0,0
+Instagram,IG-232,2026-11-10,Carrusel,Resto,no,sí,,646,25,,,,2,8,1,1,7
+Instagram,IG-233,2026-11-11,Foto,Resto,no,sí,,688,38,,,,4,4,8,2,4
+Instagram,IG-234,2026-11-11,Carrusel,Resto,no,sí,,110,0,,,,0,0,0,0,0
+Instagram,IG-235,2026-11-11,Foto,Resto,no,sí,,142,5,,,,3,0,0,0,2
+Instagram,IG-236,2026-11-11,Reel,Resto,no,sí,,245,11,21752,18,,2,0,0,0,3
+Instagram,IG-237,2026-11-11,Reel,Resto,no,sí,,194,9,13386,64,,0,5,1,1,1
+Instagram,IG-238,2026-11-11,Carrusel,Resto,no,sí,IES privadas en Jóvenes a la E,1579,88,,,,2,20,0,13,24
+Instagram,IG-239,2026-11-11,Reel,Resto,no,sí,,216,12,15378,9,,0,0,0,0,5
+Instagram,IG-240,2026-11-12,Reel,Resto,no,sí,,159,11,13781,42,,2,1,0,0,1
+Instagram,IG-241,2026-11-12,Carrusel,Resto,no,sí,,226,22,,,,0,1,0,1,5
+Instagram,IG-242,2026-11-12,Carrusel,Resto,no,sí,,69,2,,,,0,0,0,0,1
+Instagram,IG-243,2026-11-12,Foto,Resto,no,sí,,68,0,,,,0,0,0,0,0
+Instagram,IG-244,2026-11-12,Foto,Resto,no,sí,,609,159,,,,4,29,0,16,26
+Instagram,IG-245,2026-11-12,Carrusel,Resto,no,sí,,294,4,,,,1,0,0,0,1
+Instagram,IG-246,2026-11-12,Reel,Resto,no,sí,,455,117,48858,15,,4,6,0,7,10
+Instagram,IG-247,2026-11-12,Reel,Resto,no,sí,,94,4,11570,7,,2,0,0,0,0
+Instagram,IG-248,2026-11-12,Carrusel,Resto,no,sí,,86,0,,,,0,0,0,0,0
+Instagram,IG-249,2026-11-13,Carrusel,Resto,no,sí,,278,55,,,,1,8,1,1,5
+Instagram,IG-250,2026-11-13,Reel,Resto,no,sí,,37,0,7312,3,,0,0,0,0,0
+Instagram,IG-251,2026-11-13,Carrusel,Resto,no,sí,,159,2,,,,0,1,0,0,1
+Instagram,IG-252,2026-11-13,Reel,Resto,no,sí,,27,0,6602,1,,0,0,0,0,0
+Instagram,IG-253,2026-11-13,Carrusel,Resto,no,sí,,140,11,,,,0,0,0,1,1
+Instagram,IG-254,2026-11-13,Carrusel,Resto,no,sí,,110,4,,,,0,1,0,0,0
+Instagram,IG-255,2026-11-13,Reel,Resto,no,sí,,465,51,53024,28,,0,2,2,1,0
+Instagram,IG-256,2026-11-13,Foto,Resto,no,sí,,425,28,,,,0,5,1,2,3
+Instagram,IG-257,2026-11-14,Reel,Resto,no,sí,,128,39,17670,9,,1,0,7,1,3
+Instagram,IG-258,2026-11-14,Foto,Resto,no,sí,,296,6,,,,0,0,1,1,2
+Instagram,IG-259,2026-11-14,Reel,Resto,no,sí,,111,12,9177,26,,0,3,0,2,1
+Instagram,IG-260,2026-11-14,Foto,Resto,no,sí,,55,5,,,,0,3,0,0,1
+Instagram,IG-261,2026-11-15,Reel,Resto,no,sí,,60,4,8967,3,,0,1,1,0,0
+Instagram,IG-262,2026-11-15,Foto,Resto,no,sí,,159,4,,,,0,2,0,0,2
+Instagram,IG-263,2026-11-16,Foto,Resto,no,sí,,155,8,,,,1,2,2,0,0
+Instagram,IG-264,2026-11-16,Reel,Resto,no,sí,,67,6,9509,9,,0,0,1,1,1
+Instagram,IG-265,2026-11-17,Reel,Resto,no,sí,,57,43,9799,6,,3,3,9,1,6
+Instagram,IG-266,2026-11-17,Reel,Resto,no,sí,,230,55,14417,7,,3,4,16,1,5
+Instagram,IG-267,2026-11-17,Foto,Resto,no,sí,,315,40,,,,1,13,4,2,5
+Instagram,IG-268,2026-11-17,Reel,Resto,no,sí,,417,231,28733,131,,4,20,67,10,42
+Instagram,IG-269,2026-11-18,Reel,Resto,no,sí,,116,31,11708,8,,0,2,6,7,5
+Instagram,IG-270,2026-11-18,Carrusel,Resto,no,sí,,184,2,,,,0,0,0,0,1
+Instagram,IG-271,2026-11-18,Carrusel,Resto,no,sí,,1090,119,,,,2,11,33,11,52
+Instagram,IG-272,2026-11-18,Foto,Resto,no,sí,,79,9,,,,0,7,0,0,2
+Instagram,IG-273,2026-11-18,Foto,Resto,no,sí,,159,6,,,,0,1,0,0,3
+Instagram,IG-274,2026-11-19,Carrusel,Resto,no,sí,,87,0,,,,0,0,0,0,0
+Instagram,IG-275,2026-11-19,Carrusel,Resto,no,sí,,58,3,,,,0,0,1,0,1
+Instagram,IG-276,2026-11-19,Carrusel,Resto,no,sí,,501,11,,,,1,3,0,1,2
+Instagram,IG-277,2026-11-19,Carrusel,Resto,no,sí,,236,0,,,,0,0,0,0,0
+Instagram,IG-278,2026-11-20,Carrusel,Resto,no,sí,,224,17,,,,0,4,1,5,1
+Instagram,IG-279,2026-11-20,Foto,Somos E,no,sí,Teatro noviembre,187,2,,,,0,0,2,0,0
+Instagram,IG-280,2026-11-20,Foto,Resto,no,sí,,59,0,,,,0,0,0,0,0
+Instagram,IG-281,2026-11-20,Carrusel,Resto,no,sí,,843,7,,,,7,0,0,0,0
+Instagram,IG-282,2026-11-20,Carrusel,Resto,no,sí,,259,2,,,,0,1,0,0,0
+Instagram,IG-283,2026-11-20,Reel,Resto,no,sí,,125,20,10755,8,,1,2,2,1,4
+Instagram,IG-284,2026-11-21,Carrusel,Resto,no,sí,,220,21,,,,0,1,10,0,2
+Instagram,IG-285,2026-11-23,Reel,Resto,no,sí,,235,33,11622,39,,2,2,9,1,3
+Instagram,IG-286,2026-11-23,Reel,Resto,no,sí,,183,19,13110,75,,0,2,6,1,4
+Instagram,IG-287,2026-11-24,Reel,Resto,no,sí,,50,7,6417,8,,2,0,5,0,0
+Instagram,IG-288,2026-11-24,Carrusel,Resto,no,sí,,288,10,,,,0,3,0,0,2
+Instagram,IG-289,2026-11-25,Carrusel,Resto,no,sí,,32,5,,,,0,0,5,0,0
+Instagram,IG-290,2026-11-25,Reel,Resto,no,sí,,178,16,8991,19,,0,2,5,1,5
+Instagram,IG-291,2026-11-25,Foto,Resto,no,sí,,76,6,,,,0,2,2,0,0
+Instagram,IG-292,2026-11-25,Carrusel,Resto,no,sí,,123,8,,,,0,4,0,0,0
+Instagram,IG-293,2026-11-25,Carrusel,Resto,no,sí,,415,6,,,,2,0,2,0,0
+Instagram,IG-294,2026-11-26,Reel,Resto,no,sí,,94,9,6471,12,,4,0,2,0,0
+Instagram,IG-295,2026-11-26,Carrusel,Resto,no,sí,,263,5,,,,0,1,1,0,1
+Instagram,IG-296,2026-11-26,Foto,Resto,no,sí,,126,7,,,,1,0,6,0,0
+Instagram,IG-297,2026-11-26,Carrusel,Resto,no,sí,,228,10,,,,0,2,4,0,1
+Instagram,IG-298,2026-11-26,Carrusel,Resto,no,sí,,625,9,,,,1,0,7,0,1
+Instagram,IG-299,2026-11-27,Carrusel,Resto,no,sí,,54,14,,,,0,0,10,0,0
+Instagram,IG-300,2026-11-27,Foto,Resto,no,sí,,63,13,,,,0,2,8,0,2
+Instagram,IG-301,2026-11-28,Reel,Resto,no,sí,,25,5,7072,2,,0,0,1,0,3
+Instagram,IG-302,2026-11-28,Carrusel,Resto,no,sí,,243,8,,,,0,4,2,1,0
+Instagram,IG-303,2026-11-30,Foto,Resto,no,sí,,164,29,,,,2,3,10,1,4
+Instagram,IG-304,2026-11-30,Carrusel,Resto,no,sí,,84,32,,,,0,7,11,0,2
+Instagram,IG-305,2026-12-01,Carrusel,Resto,no,sí,,450,141,,,,5,16,41,8,16
+Instagram,IG-306,2026-12-01,Reel,Resto,no,sí,,350,10,27283,213,,0,2,3,0,3
+Instagram,IG-307,2026-12-01,Carrusel,Resto,no,sí,,95,9,,,,0,0,3,1,5
+Instagram,IG-308,2026-12-02,Reel,Resto,no,sí,,425,3,28857,14,,1,0,0,0,1
+Instagram,IG-309,2026-12-02,Carrusel,Resto,no,sí,,157,15,,,,1,1,2,0,3
+Instagram,IG-310,2026-12-02,Reel,Resto,no,sí,,204,9,11220,86,,0,3,1,0,2
+Instagram,IG-311,2026-12-02,Carrusel,Resto,no,sí,,248,12,,,,2,2,3,0,1
+Instagram,IG-312,2026-12-02,Carrusel,Resto,no,sí,,264,4,,,,0,1,0,0,0
+Instagram,IG-313,2026-12-03,Reel,Resto,no,sí,,72,4,9163,0,,0,0,2,0,2
+Instagram,IG-314,2026-12-03,Foto,Somos E,no,sí,Descuento vacaciones,358,5,,,,0,1,0,0,0
+Instagram,IG-315,2026-12-03,Carrusel,Resto,no,sí,,151,4,,,,0,0,3,1,0
+Instagram,IG-316,2026-12-04,Reel,Resto,no,sí,,120,2,11392,42,,0,0,0,0,2
+Instagram,IG-317,2026-12-04,Carrusel,Resto,no,sí,,408,107,,,,3,20,28,4,16
+Instagram,IG-318,2026-12-05,Foto,Resto,no,sí,,358,3,,,,1,0,0,1,1
+Instagram,IG-319,2026-12-05,Reel,Resto,no,sí,,113,1,9419,4,,0,0,0,0,1
+Instagram,IG-320,2026-12-06,Reel,Resto,no,sí,,35,0,6708,1,,0,0,0,0,0
+Instagram,IG-321,2026-12-06,Reel,Resto,no,sí,,278,3,19454,29,,0,0,1,0,2
+Instagram,IG-322,2026-12-07,Reel,Resto,no,sí,,86,0,10536,4,,0,0,0,0,0
+Instagram,IG-323,2026-12-07,Reel,Resto,no,sí,,166,16,10668,31,,0,2,4,1,5
+Instagram,IG-324,2026-12-07,Reel,Resto,no,sí,,51,3,7989,2,,2,1,0,0,0
+Instagram,IG-325,2026-12-07,Carrusel,Resto,no,sí,,225,5,,,,1,1,0,0,2
+Instagram,IG-326,2026-12-08,Reel,Resto,no,sí,,44,0,7196,0,,0,0,0,0,0
+Instagram,IG-327,2026-12-08,Reel,Resto,no,sí,,56,1,7084,13,,0,0,0,0,1
+Instagram,IG-328,2026-12-09,Reel,Resto,no,sí,,136,9,12828,60,,1,2,3,0,3
+Instagram,IG-329,2026-12-09,Foto,Resto,no,sí,,69,1,,,,0,0,0,1,0
+Instagram,IG-330,2026-12-09,Carrusel,Resto,no,sí,,513,7,,,,2,1,1,0,0
+Instagram,IG-331,2026-12-10,Carrusel,Resto,no,sí,,448,4,,,,3,0,1,0,0
+Instagram,IG-332,2026-12-10,Carrusel,Resto,no,sí,,234,3,,,,1,1,1,0,0
+Instagram,IG-333,2026-12-11,Carrusel,Resto,no,sí,,97,1,,,,0,0,1,0,0
+Instagram,IG-334,2026-12-11,Reel,Resto,no,sí,,11,2,4215,0,,0,0,2,0,0
+Instagram,IG-335,2026-12-11,Reel,Resto,no,sí,,89,0,11419,9,,0,0,0,0,0
+Instagram,IG-336,2026-12-11,Foto,Somos E,no,sí,Teatro diciembre,218,9,,,,0,0,5,0,2
+Instagram,IG-337,2026-12-12,Reel,Resto,sí,no,Mención #SomosE,78,1,10878,4,,0,0,0,1,0
+Instagram,IG-338,2026-12-12,Carrusel,Resto,no,no,,513,5,,,,1,2,0,0,0
+Instagram,IG-339,2026-12-13,Reel,Resto,no,no,,13,0,4297,1,,0,0,0,0,0
+Instagram,IG-340,2026-12-13,Carrusel,Resto,no,no,,257,13,,,,0,1,2,0,5
+Instagram,IG-341,2026-12-14,Reel,Resto,no,no,,31,1,6575,0,,0,0,1,0,0
+Instagram,IG-342,2026-12-14,Reel,Resto,no,no,,93,4,6202,4,,2,0,2,0,0
+Instagram,IG-343,2026-12-14,Carrusel,Resto,no,no,,363,53,,,,2,7,14,2,27
+Instagram,IG-344,2026-12-14,Carrusel,Resto,no,no,,203,4,,,,2,0,2,0,0
+Instagram,IG-345,2026-12-15,Carrusel,Resto,no,no,,53,1,,,,0,0,1,0,0
+Instagram,IG-346,2026-12-16,Reel,Resto,no,no,,75,1,7351,32,,0,0,0,0,1
+Instagram,IG-347,2026-12-16,Reel,Resto,no,no,,167,2,12006,62,,0,2,0,0,0
+Instagram,IG-348,2026-12-16,Carrusel,Resto,no,no,,52,2,,,,0,0,1,0,1
+Instagram,IG-349,2026-12-16,Carrusel,Resto,no,no,,420,5,,,,4,1,0,0,0
+Instagram,IG-350,2026-12-16,Carrusel,Resto,no,no,,3,1,,,,1,0,0,0,0
+Instagram,IG-351,2026-12-16,Reel,Resto,no,no,,182,17,5978,8,,13,3,0,0,1
+Instagram,IG-352,2026-12-17,Carrusel,Resto,no,no,,301,8,,,,5,2,0,0,1
+Instagram,IG-353,2026-12-17,Carrusel,Resto,no,no,,333,1,,,,0,1,0,0,0
+Instagram,IG-354,2026-12-18,Carrusel,Resto,no,no,,113,43,,,,0,0,0,0,41
+Instagram,IG-355,2026-12-21,Carrusel,Resto,no,no,,59,1,,,,0,0,0,0,1
+Instagram,IG-356,2026-12-21,Carrusel,Resto,no,no,,63,2,,,,0,1,1,0,0
+TikTok,TT-000,2026-08-28,Video,Resto,no,no,Testimonio: Santiago en la Konrad Lorenz,257,4,160800,5,12,1,0,0,0,1
+TikTok,TT-001,2026-08-28,Fotos,Resto,no,no,,15,0,627,0,0,0,0,0,0,0
+TikTok,TT-002,2026-08-28,Fotos,Resto,no,no,,10,2,924,0,0,0,0,1,0,0
+TikTok,TT-003,2026-08-29,Fotos,Resto,no,no,,12,0,871,3,3,0,0,0,0,0
+TikTok,TT-004,2026-08-29,Video,Resto,sí,no,Lanzamiento: #SomosE un éxito total,26,2,791,4,0,0,1,0,0,0
+TikTok,TT-005,2026-08-29,Fotos,Resto,no,no,,29,3,1547,4,2,1,1,0,0,0
+TikTok,TT-006,2026-08-30,Video,Resto,no,no,,45,0,1258,2,4,0,0,0,0,0
+TikTok,TT-007,2026-08-30,Fotos,Resto,no,no,,10,0,551,0,1,0,0,0,0,0
+TikTok,TT-008,2026-08-31,Video,Resto,no,no,,43,1,1057,0,1,0,0,0,0,1
+TikTok,TT-009,2026-08-31,Fotos,Resto,no,no,,13,0,611,0,0,0,0,0,0,0
+TikTok,TT-010,2026-09-01,Video,Resto,no,no,,82,2,2463,35,15,0,0,0,0,1
+TikTok,TT-011,2026-09-03,Fotos,Resto,no,no,,14,0,1117,8,3,0,0,0,0,0
+TikTok,TT-012,2026-09-03,Fotos,Resto,no,no,,14,0,875,4,2,0,0,0,0,0
+TikTok,TT-013,2026-09-04,Fotos,Resto,no,no,,14,2,884,2,0,0,0,0,0,1
+TikTok,TT-014,2026-09-04,Fotos,Resto,no,no,,8,4,895,1,0,0,0,1,0,1
+TikTok,TT-015,2026-09-04,Fotos,Resto,no,no,,15,0,1054,3,3,0,0,0,0,0
+TikTok,TT-016,2026-09-05,Video,Resto,no,no,,43,1,937,1,3,0,0,0,0,1
+TikTok,TT-017,2026-09-06,Video,Resto,no,no,,14,0,776,0,0,0,0,0,0,0
+TikTok,TT-018,2026-09-07,Video,Resto,no,no,,31,2,876,3,1,0,0,0,0,1
+TikTok,TT-019,2026-09-08,Fotos,Resto,no,no,,17,5,637,0,1,1,2,0,0,0
+TikTok,TT-020,2026-09-08,Video,Resto,no,no,,27,4,747,0,0,1,0,1,0,0
+TikTok,TT-021,2026-09-08,Fotos,Resto,no,no,,43,0,2862,3,1,0,0,0,0,0
+TikTok,TT-022,2026-09-08,Video,Resto,no,no,,57,4,1707,3,7,2,0,0,0,0
+TikTok,TT-023,2026-09-09,Video,Resto,no,no,,16,0,587,0,0,0,0,0,0,0
+TikTok,TT-024,2026-09-10,Video,Resto,no,no,,50,2,4275,2,6,0,0,0,0,1
+TikTok,TT-025,2026-09-10,Video,Resto,no,no,,144,2,5051,3,4,1,0,0,0,0
+TikTok,TT-026,2026-09-11,Fotos,Resto,no,no,,10,2,643,0,0,0,0,1,0,0
+TikTok,TT-027,2026-09-12,Video,Resto,no,no,,17,0,754,0,1,0,0,0,0,0
+TikTok,TT-028,2026-09-12,Fotos,Resto,no,no,,24,0,911,0,1,0,0,0,0,0
+TikTok,TT-029,2026-09-12,Video,Resto,no,no,,62,11,2417,5,7,2,4,0,0,0
+TikTok,TT-030,2026-09-13,Video,Resto,no,no,,40,2,1302,2,4,0,0,0,0,2
+TikTok,TT-031,2026-09-13,Fotos,Resto,no,no,,25,0,1281,0,2,0,0,0,0,0
+TikTok,TT-032,2026-09-14,Video,Resto,no,no,,570,35,24600,232,108,3,8,1,1,8
+TikTok,TT-033,2026-09-15,Video,Resto,no,no,,602,41,12500,57,60,3,9,1,0,7
+TikTok,TT-034,2026-09-16,Video,Resto,no,no,,175,6,7605,11,10,0,2,0,0,1
+TikTok,TT-035,2026-09-16,Fotos,Resto,no,no,,29,0,1253,0,1,0,0,0,0,0
+TikTok,TT-036,2026-09-16,Fotos,Resto,no,no,,30,0,2361,8,3,0,0,0,0,0
+TikTok,TT-037,2026-09-17,Video,Resto,no,no,,43,0,2592,2,1,0,0,0,0,0
+TikTok,TT-038,2026-09-18,Fotos,Resto,no,no,,14,0,790,0,1,0,0,0,0,0
+TikTok,TT-039,2026-09-18,Video,Resto,no,no,,69,4,5104,18,5,0,1,0,0,1
+TikTok,TT-040,2026-09-19,Video,Resto,no,no,,72,2,4901,3,8,0,0,0,0,1
+TikTok,TT-041,2026-09-20,Video,Somos E,no,sí,Educación financiera,65,0,4633,2,4,0,0,0,0,0
+TikTok,TT-042,2026-09-22,Fotos,Resto,no,sí,,115,28,7901,65,26,1,8,0,2,4
+TikTok,TT-043,2026-09-22,Fotos,Somos E,no,sí,Parche Casa Nasqua,17,0,1915,2,2,0,0,0,0,0
+TikTok,TT-044,2026-09-22,Fotos,Resto,no,sí,Pago del apoyo económico: septiembre,577,62,31300,259,100,3,11,6,2,14
+TikTok,TT-045,2026-09-22,Fotos,Resto,no,sí,,5,0,1260,0,2,0,0,0,0,0
+TikTok,TT-046,2026-09-22,Video,Resto,no,sí,,49,13,3384,4,5,0,4,1,0,5
+TikTok,TT-047,2026-09-23,Fotos,Resto,no,sí,,61,26,4115,21,12,1,9,1,0,2
+TikTok,TT-048,2026-09-23,Fotos,Resto,no,sí,,26,2,2714,4,6,0,1,0,0,0
+TikTok,TT-049,2026-09-24,Fotos,Resto,no,sí,,56,14,4271,29,15,1,4,0,1,3
+TikTok,TT-050,2026-09-25,Fotos,Resto,no,sí,,45,11,4678,39,15,0,3,0,1,2
+TikTok,TT-051,2026-09-25,Fotos,Resto,no,sí,,12,2,1327,2,0,0,1,0,0,0
+TikTok,TT-052,2026-09-26,Fotos,Resto,no,sí,,55,10,4301,42,16,0,5,0,0,0
+TikTok,TT-053,2026-09-27,Fotos,Resto,no,sí,,301,33,25700,422,71,2,9,0,2,10
+TikTok,TT-054,2026-09-28,Fotos,Resto,no,sí,,33,22,3655,25,9,1,8,0,1,3
+TikTok,TT-055,2026-09-28,Fotos,Resto,no,sí,,14,0,712,1,0,0,0,0,0,0
+TikTok,TT-056,2026-09-28,Video,Resto,no,sí,,244,7,10800,65,29,2,2,0,0,1
+TikTok,TT-057,2026-09-28,Fotos,Resto,no,sí,,68,23,3519,9,12,2,4,2,2,3
+TikTok,TT-058,2026-09-28,Fotos,Resto,no,sí,,17,2,962,0,0,1,0,0,0,0
+TikTok,TT-059,2026-09-29,Video,Resto,no,sí,,129,10,4243,8,5,2,1,0,0,2
+TikTok,TT-060,2026-09-29,Fotos,Resto,no,sí,,58,8,2705,19,21,0,2,2,0,0
+TikTok,TT-061,2026-09-29,Fotos,Resto,no,sí,,14,0,1114,0,1,0,0,0,0,0
+TikTok,TT-062,2026-09-30,Fotos,Resto,no,sí,,78,17,4752,7,7,0,3,6,0,0
+TikTok,TT-063,2026-09-30,Video,Resto,no,sí,,29,2,1074,3,3,0,0,0,0,1
+TikTok,TT-064,2026-09-30,Video,Resto,no,sí,,9,0,1552,0,3,0,0,0,0,0
+TikTok,TT-065,2026-09-30,Fotos,Resto,no,sí,,50,4,2745,17,11,0,2,0,0,0
+TikTok,TT-066,2026-10-01,Fotos,Resto,no,sí,,12,2,1072,0,0,0,0,1,0,0
+TikTok,TT-067,2026-10-01,Fotos,Resto,no,sí,,12,2,1119,0,1,1,0,0,0,0
+TikTok,TT-068,2026-10-02,Fotos,Resto,no,sí,,94,7,4332,11,3,0,2,1,0,1
+TikTok,TT-069,2026-10-02,Fotos,Resto,no,sí,,17,0,1294,0,1,0,0,0,0,0
+TikTok,TT-070,2026-10-02,Fotos,Resto,no,sí,,17,0,1212,1,0,0,0,0,0,0
+TikTok,TT-071,2026-10-03,Fotos,Resto,no,sí,,19,4,1779,8,4,0,1,0,0,1
+TikTok,TT-072,2026-10-04,Fotos,Resto,no,sí,,10,0,990,0,1,0,0,0,0,0
+TikTok,TT-073,2026-10-05,Fotos,Resto,no,sí,,19,0,1656,0,3,0,0,0,0,0
+TikTok,TT-074,2026-10-05,Video,Resto,no,sí,,33,0,1318,2,9,0,0,0,0,0
+TikTok,TT-075,2026-10-06,Video,Resto,no,sí,Convocatoria ETITC y SENA,487,27,26500,458,126,0,3,0,5,13
+TikTok,TT-076,2026-10-07,Fotos,Resto,no,sí,,26,2,2179,10,5,0,0,0,1,1
+TikTok,TT-077,2026-10-07,Fotos,Resto,no,sí,,16,0,1215,4,2,0,0,0,0,0
+TikTok,TT-078,2026-10-08,Fotos,Resto,no,sí,,47,4,3925,23,10,0,2,0,0,0
+TikTok,TT-079,2026-10-08,Fotos,Resto,no,sí,,40,3,2507,9,13,0,0,1,0,0
+TikTok,TT-080,2026-10-09,Fotos,Resto,no,sí,,27,0,2199,11,4,0,0,0,0,0
+TikTok,TT-081,2026-10-09,Fotos,Somos E,no,sí,Plan SOFA,29,0,2427,7,9,0,0,0,0,0
+TikTok,TT-082,2026-10-09,Fotos,Somos E,no,sí,Qué es Somos E,15,0,911,0,2,0,0,0,0,0
+TikTok,TT-083,2026-10-09,Fotos,Resto,no,sí,,15,4,1399,4,7,0,0,0,1,0
+TikTok,TT-084,2026-10-09,Fotos,Resto,no,sí,,18,0,1884,5,3,0,0,0,0,0
+TikTok,TT-085,2026-10-09,Fotos,Resto,sí,sí,Mención #SomosE (Halloween),28,0,1092,0,0,0,0,0,0,0
+TikTok,TT-086,2026-10-10,Fotos,Resto,no,sí,,11,0,769,0,1,0,0,0,0,0
+TikTok,TT-087,2026-10-10,Fotos,Resto,no,sí,,43,7,2977,18,6,0,3,0,0,1
+TikTok,TT-088,2026-10-10,Video,Resto,no,sí,,44,2,1482,0,3,0,0,1,0,0
+TikTok,TT-089,2026-10-10,Video,Resto,no,sí,,80,7,4255,4,5,1,0,0,2,3
+TikTok,TT-090,2026-10-10,Fotos,Resto,no,sí,,15,0,920,2,2,0,0,0,0,0
+TikTok,TT-091,2026-10-11,Fotos,Resto,no,sí,,30,10,2527,18,3,0,4,0,1,1
+TikTok,TT-092,2026-10-11,Fotos,Somos E,no,sí,Pase Atenea,192,35,9695,56,27,8,13,2,0,1
+TikTok,TT-093,2026-10-11,Video,Resto,no,sí,,20,0,1449,0,1,0,0,0,0,0
+TikTok,TT-094,2026-10-12,Fotos,Resto,no,sí,,174,16,9807,35,22,1,4,2,1,2
+TikTok,TT-095,2026-10-12,Video,Resto,no,sí,,45,2,1607,3,4,0,1,0,0,1
+TikTok,TT-096,2026-10-12,Video,Resto,no,sí,«Salió en la tele y cierra mañana»,2027,43,131100,1654,497,5,14,0,3,8
+TikTok,TT-097,2026-10-12,Fotos,Resto,no,sí,,17,9,2294,9,1,0,3,0,1,2
+TikTok,TT-098,2026-10-13,Fotos,Somos E,no,sí,Caminos Compartidos,15,0,1145,0,2,0,0,0,0,0
+TikTok,TT-099,2026-10-13,Fotos,Resto,no,sí,,9,0,1378,2,1,0,0,0,0,0
+TikTok,TT-100,2026-10-13,Video,Resto,no,sí,Convocatoria Roberto Zarama: becas doctorales,1211,49,38800,646,602,1,10,1,8,13
+TikTok,TT-101,2026-10-13,Fotos,Resto,no,sí,,201,40,18700,296,73,1,9,0,5,10
+TikTok,TT-102,2026-10-14,Video,Resto,no,sí,,27,0,1067,3,3,0,0,0,0,0
+TikTok,TT-103,2026-10-14,Fotos,Resto,no,sí,,22,2,1878,17,2,0,0,1,0,0
+TikTok,TT-104,2026-10-14,Video,Resto,no,sí,,22,8,2067,28,7,0,1,0,0,2
+TikTok,TT-105,2026-10-14,Video,Resto,no,sí,,27,0,1087,1,2,0,0,0,0,0
+TikTok,TT-106,2026-10-15,Fotos,Resto,no,sí,,276,29,10100,42,25,1,2,2,1,8
+TikTok,TT-107,2026-10-15,Fotos,Somos E,no,sí,Fuerza Joven,21,2,1269,2,1,0,1,0,0,0
+TikTok,TT-108,2026-10-16,Video,Resto,no,sí,,11,0,872,3,1,0,0,0,0,0
+TikTok,TT-109,2026-10-16,Video,Resto,no,sí,,21,0,851,6,0,0,0,0,0,0
+TikTok,TT-110,2026-10-17,Fotos,Somos E,no,sí,El Parche,9,0,951,0,1,0,0,0,0,0
+TikTok,TT-111,2026-10-17,Fotos,Resto,no,sí,,44,8,3784,26,7,0,0,0,2,3
+TikTok,TT-112,2026-10-18,Video,Resto,no,sí,,28,0,1916,1,5,0,0,0,0,0
+TikTok,TT-113,2026-10-18,Video,Resto,no,sí,,38,0,1895,4,3,0,0,0,0,0
+TikTok,TT-114,2026-10-18,Video,Resto,no,sí,#AteneaEnMedios: más de 3.000 becas,25400,486,815400,17000,8083,35,111,13,48,213
+TikTok,TT-115,2026-10-19,Fotos,Resto,no,sí,,27,4,1850,2,1,0,0,2,0,0
+TikTok,TT-116,2026-10-19,Video,Resto,no,sí,¿Ya sabes qué vas a estudiar en 2027?,3663,206,137800,4555,1344,10,66,8,18,38
+TikTok,TT-117,2026-10-19,Video,Resto,no,sí,,313,13,9927,200,141,0,4,0,0,3
+TikTok,TT-118,2026-10-19,Fotos,Somos E,no,sí,Del día 1 al título,16,2,2533,0,2,0,1,0,0,0
+TikTok,TT-119,2026-10-20,Fotos,Resto,no,sí,Avance de pagos de apoyos de sostenimiento,933,106,48500,376,187,1,29,17,1,22
+TikTok,TT-120,2026-10-20,Fotos,Resto,no,sí,,201,8,13000,86,59,0,2,0,2,2
+TikTok,TT-121,2026-10-21,Video,Resto,no,sí,,19,0,1100,0,4,0,0,0,0,0
+TikTok,TT-122,2026-10-21,Fotos,Somos E,no,sí,Aliados,23,5,1326,2,3,0,2,1,0,0
+TikTok,TT-123,2026-10-21,Fotos,Resto,no,sí,,41,0,2006,1,2,0,0,0,0,0
+TikTok,TT-124,2026-10-21,Fotos,Resto,no,sí,,55,0,4421,20,18,0,0,0,0,0
+TikTok,TT-125,2026-10-22,Video,Resto,no,sí,,46,1,2085,3,2,0,0,0,0,1
+TikTok,TT-126,2026-10-22,Fotos,Resto,no,sí,,28,0,2113,9,1,0,0,0,0,0
+TikTok,TT-127,2026-10-23,Fotos,Somos E,no,sí,Ya formas parte,18,3,1627,4,5,0,1,0,0,1
+TikTok,TT-128,2026-10-23,Video,Resto,no,sí,,408,31,12500,254,140,4,7,2,0,10
+TikTok,TT-129,2026-10-23,Fotos,Resto,no,sí,,14,0,1565,0,0,0,0,0,0,0
+TikTok,TT-130,2026-10-23,Fotos,Resto,no,sí,,28,0,2539,3,0,0,0,0,0,0
+TikTok,TT-131,2026-10-24,Video,Resto,no,sí,,31,3,2220,3,1,0,2,0,0,0
+TikTok,TT-132,2026-10-24,Video,Resto,no,sí,,40,4,2137,3,1,0,1,1,0,0
+TikTok,TT-133,2026-10-24,Video,Resto,no,sí,,75,9,3516,3,11,1,3,0,0,3
+TikTok,TT-134,2026-10-25,Fotos,Resto,no,sí,,29,2,2792,8,3,0,0,0,1,0
+TikTok,TT-135,2026-10-26,Video,Resto,no,sí,,36,0,1596,5,9,0,0,0,0,0
+TikTok,TT-136,2026-10-27,Video,Resto,no,sí,,496,48,16400,223,100,2,13,2,6,12
+TikTok,TT-137,2026-10-27,Fotos,Somos E,no,sí,Inglés Berlitz,36,2,3094,10,12,0,0,0,0,0
+TikTok,TT-138,2026-10-28,Fotos,Resto,no,sí,,13,3,1586,3,2,1,0,0,0,1
+TikTok,TT-139,2026-10-28,Video,Resto,no,sí,,43,5,1830,14,3,0,1,1,1,0
+TikTok,TT-140,2026-10-29,Fotos,Resto,no,sí,,36,5,2612,6,2,0,0,0,2,1
+TikTok,TT-141,2026-10-29,Video,Resto,no,sí,,142,5,7032,97,60,0,0,0,0,3
+TikTok,TT-142,2026-10-30,Video,Resto,no,sí,,414,45,22700,191,113,5,10,2,3,12
+TikTok,TT-143,2026-10-31,Fotos,Resto,no,sí,,26,6,3234,10,3,0,2,0,1,1
+TikTok,TT-144,2026-11-03,Fotos,Resto,no,sí,,245,32,12100,160,41,2,11,6,4,3
+TikTok,TT-145,2026-11-03,Video,Resto,no,sí,,92,5,4830,33,21,0,2,0,0,0
+TikTok,TT-146,2026-11-04,Video,Resto,no,sí,,165,11,4791,64,10,3,0,4,0,1
+TikTok,TT-147,2026-11-04,Fotos,Resto,sí,sí,Mención #SomosE (taller),21,0,1121,0,0,0,0,0,0,0
+TikTok,TT-148,2026-11-04,Fotos,Resto,no,sí,,37,4,3145,9,7,0,1,0,0,2
+TikTok,TT-149,2026-11-07,Video,Resto,no,sí,,46,4,1921,4,6,0,0,0,0,2
+TikTok,TT-150,2026-11-07,Video,Resto,no,sí,,29,4,1823,18,10,0,0,0,2,0
+TikTok,TT-151,2026-11-07,Fotos,Resto,no,sí,,18,0,1213,1,6,0,0,0,0,0
+TikTok,TT-152,2026-11-07,Fotos,Resto,no,sí,,7,4,1315,0,1,0,1,0,0,1
+TikTok,TT-153,2026-11-08,Fotos,Resto,no,sí,,161,31,12500,105,49,1,13,0,3,6
+TikTok,TT-154,2026-11-09,Video,Resto,no,sí,,31,0,1230,17,8,0,0,0,0,0
+TikTok,TT-155,2026-11-09,Fotos,Resto,no,sí,,7,2,1495,2,1,0,1,0,0,0
+TikTok,TT-156,2026-11-09,Fotos,Resto,no,sí,,301,53,22000,122,58,2,12,8,4,11
+TikTok,TT-157,2026-11-09,Video,Resto,no,sí,,40,0,3146,20,13,0,0,0,0,0
+TikTok,TT-158,2026-11-09,Video,Resto,no,sí,,96,3,3619,32,14,1,1,0,0,0
+TikTok,TT-159,2026-11-09,Fotos,Resto,no,sí,,65,0,3308,4,4,0,0,0,0,0
+TikTok,TT-160,2026-11-09,Fotos,Resto,no,sí,,51,11,4698,19,7,0,4,0,0,2
+TikTok,TT-161,2026-11-10,Fotos,Resto,no,sí,,46,2,4208,28,16,0,1,0,0,0
+TikTok,TT-162,2026-11-10,Fotos,Resto,no,sí,,25,4,2626,16,7,0,1,0,0,1
+TikTok,TT-163,2026-11-10,Fotos,Resto,no,sí,,19,0,2167,2,2,0,0,0,0,0
+TikTok,TT-164,2026-11-10,Fotos,Resto,no,sí,,16,1,1262,0,0,0,1,0,0,0
+TikTok,TT-165,2026-11-10,Fotos,Resto,no,sí,,360,27,15800,300,139,2,7,0,1,7
+TikTok,TT-166,2026-11-11,Fotos,Resto,no,sí,,53,1,3329,2,4,0,1,0,0,0
+TikTok,TT-167,2026-11-11,Fotos,Resto,no,sí,,11,0,1321,0,2,0,0,0,0,0
+TikTok,TT-168,2026-11-11,Fotos,Resto,no,sí,IES privadas en Jóvenes a la E,820,85,39100,716,303,4,26,3,14,42
+TikTok,TT-169,2026-11-12,Video,Resto,no,sí,,23,0,2258,9,6,0,0,0,0,0
+TikTok,TT-170,2026-11-12,Fotos,Resto,no,sí,,14,0,1559,2,12,0,0,0,0,0
+TikTok,TT-171,2026-11-12,Fotos,Resto,no,sí,,10,2,1362,0,0,0,1,0,0,0
+TikTok,TT-172,2026-11-12,Fotos,Resto,no,sí,,82,55,4418,30,14,0,6,1,6,23
+TikTok,TT-173,2026-11-12,Video,Resto,no,sí,,151,10,7870,24,26,0,4,0,1,3
+TikTok,TT-174,2026-11-12,Fotos,Resto,no,sí,,16,0,978,0,0,0,0,0,0,0
+TikTok,TT-175,2026-11-13,Fotos,Resto,no,sí,,42,18,3362,8,16,1,9,0,1,6
+TikTok,TT-176,2026-11-13,Video,Resto,no,sí,,41,0,2587,9,1,0,0,0,0,0
+TikTok,TT-177,2026-11-13,Video,Resto,no,sí,7.600 jóvenes de Bosa en educación superior,947,24,43700,469,167,2,7,1,3,11
+TikTok,TT-178,2026-11-13,Fotos,Resto,no,sí,,78,1,6037,71,20,0,0,0,1,0
+TikTok,TT-179,2026-11-14,Video,Resto,no,sí,,23,5,1855,4,3,1,3,1,0,0
+TikTok,TT-180,2026-11-14,Fotos,Resto,no,sí,,33,0,2667,6,14,0,0,0,0,0
+TikTok,TT-181,2026-11-14,Video,Resto,no,sí,,14,2,923,2,2,0,1,1,0,0
+TikTok,TT-182,2026-11-14,Fotos,Resto,no,sí,,14,0,1846,3,1,0,0,0,0,0
+TikTok,TT-183,2026-11-15,Video,Resto,no,sí,,38,0,2240,3,7,0,0,0,0,0
+TikTok,TT-184,2026-11-15,Fotos,Resto,no,sí,,23,1,2827,16,2,0,0,0,0,0
+TikTok,TT-185,2026-11-16,Fotos,Resto,no,sí,,45,2,4886,26,14,0,2,0,0,0
+TikTok,TT-186,2026-11-16,Video,Resto,no,sí,,45,6,2490,3,7,1,1,0,0,3
+TikTok,TT-187,2026-11-17,Video,Resto,no,sí,,45,8,2895,30,12,1,1,0,1,3
+TikTok,TT-188,2026-11-17,Fotos,Resto,no,sí,,58,11,4484,47,16,1,3,0,1,2
+TikTok,TT-189,2026-11-17,Video,Resto,no,sí,,127,37,5044,50,9,1,6,9,2,6
+TikTok,TT-190,2026-11-18,Video,Resto,no,sí,,26,8,1579,2,1,0,1,0,0,3
+TikTok,TT-191,2026-11-18,Fotos,Resto,no,sí,,23,3,1981,9,2,0,0,0,0,2
+TikTok,TT-192,2026-11-19,Fotos,Resto,no,sí,,15,0,1103,1,2,0,0,0,0,0
+TikTok,TT-193,2026-11-19,Fotos,Resto,no,sí,,13,0,977,1,1,0,0,0,0,0
+TikTok,TT-194,2026-11-19,Fotos,Resto,no,sí,,20,0,1440,4,9,0,0,0,0,0
+TikTok,TT-195,2026-11-19,Fotos,Resto,no,sí,,17,0,1591,1,3,0,0,0,0,0
+TikTok,TT-196,2026-11-20,Fotos,Resto,no,sí,,24,2,2509,11,3,0,1,0,0,0
+TikTok,TT-197,2026-11-20,Fotos,Resto,no,sí,,8,0,529,0,0,0,0,0,0,0
+TikTok,TT-198,2026-11-20,Fotos,Resto,no,sí,,21,0,765,0,1,0,0,0,0,0
+TikTok,TT-199,2026-11-20,Video,Resto,no,sí,,73,11,2351,6,9,1,2,0,0,3
+TikTok,TT-200,2026-11-21,Fotos,Resto,no,sí,,12,0,906,0,0,0,0,0,0,0
+TikTok,TT-201,2026-11-23,Video,Resto,no,sí,,28,1,707,4,4,0,0,0,0,1
+TikTok,TT-202,2026-11-23,Video,Resto,no,sí,,86,5,3379,23,26,1,1,0,0,1
+TikTok,TT-203,2026-11-25,Fotos,Resto,no,sí,,7,0,445,1,1,0,0,0,0,0
+TikTok,TT-204,2026-11-25,Video,Resto,no,sí,,63,9,1519,13,1,1,2,0,0,3
+TikTok,TT-205,2026-11-25,Fotos,Resto,no,sí,,35,4,1277,9,14,0,2,0,0,0
+TikTok,TT-206,2026-11-26,Video,Resto,no,sí,,12,0,458,0,2,0,0,0,0,0
+TikTok,TT-207,2026-11-26,Fotos,Resto,no,sí,,50,4,4020,17,12,0,2,0,0,1
+TikTok,TT-208,2026-11-26,Fotos,Resto,no,sí,,6,0,654,3,0,0,0,0,0,0
+TikTok,TT-209,2026-11-26,Fotos,Resto,no,sí,,55,0,4092,16,4,0,0,0,0,0
+TikTok,TT-210,2026-11-26,Fotos,Resto,no,sí,,24,2,967,0,0,0,1,0,0,0
+TikTok,TT-211,2026-11-27,Fotos,Resto,no,sí,,12,1,829,1,0,0,0,0,1,0
+TikTok,TT-212,2026-11-28,Fotos,Resto,no,sí,,25,1,2148,6,2,0,1,0,0,0
+TikTok,TT-213,2026-11-30,Fotos,Resto,no,sí,,17,2,1036,2,6,0,0,0,0,2
+TikTok,TT-214,2026-11-30,Fotos,Resto,no,sí,,13,2,811,2,4,0,0,2,0,0
+TikTok,TT-215,2026-12-01,Fotos,Resto,no,sí,,50,22,3284,23,3,0,3,7,4,4
+TikTok,TT-216,2026-12-01,Video,Resto,no,sí,,541,4,25500,511,195,0,0,0,1,3
+TikTok,TT-217,2026-12-01,Video,Resto,no,sí,,106,0,4467,80,50,0,0,0,0,0
+TikTok,TT-218,2026-12-02,Video,Resto,no,sí,,226,14,8383,32,21,1,2,1,2,5
+TikTok,TT-219,2026-12-02,Video,Resto,no,sí,,24,0,753,0,0,0,0,0,0,0
+TikTok,TT-220,2026-12-02,Fotos,Resto,no,sí,,16,0,838,0,0,0,0,0,0,0
+TikTok,TT-221,2026-12-03,Video,Resto,no,sí,,24,0,700,0,3,0,0,0,0,0
+TikTok,TT-222,2026-12-03,Fotos,Somos E,no,sí,Descuento vacaciones,51,0,2249,16,11,0,0,0,0,0
+TikTok,TT-223,2026-12-03,Fotos,Resto,no,sí,,69,10,4717,46,29,0,5,1,1,1
+TikTok,TT-224,2026-12-04,Video,Resto,no,sí,,22,0,840,8,4,0,0,0,0,0
+TikTok,TT-225,2026-12-05,Video,Resto,no,sí,,26,4,1159,0,0,1,0,0,0,1
+TikTok,TT-226,2026-12-05,Fotos,Resto,no,sí,,66,28,4015,32,7,1,5,5,0,5
+TikTok,TT-227,2026-12-06,Video,Resto,no,sí,,60,2,1456,2,2,0,1,0,0,1
+TikTok,TT-228,2026-12-06,Video,Resto,no,sí,,13,0,615,0,0,0,0,0,0,0
+TikTok,TT-229,2026-12-06,Video,Resto,no,sí,,52,2,1165,3,3,0,0,0,0,1
+TikTok,TT-230,2026-12-07,Video,Resto,no,sí,,23,0,905,2,2,0,0,0,0,0
+TikTok,TT-231,2026-12-07,Video,Resto,no,sí,,40,0,1291,10,3,0,0,0,0,0
+TikTok,TT-232,2026-12-07,Video,Resto,no,sí,,15,0,798,1,2,0,0,0,0,0
+TikTok,TT-233,2026-12-07,Fotos,Resto,no,sí,,31,0,819,0,2,0,0,0,0,0
+TikTok,TT-234,2026-12-08,Video,Resto,no,sí,,23,0,681,1,1,0,0,0,0,0
+TikTok,TT-235,2026-12-08,Video,Resto,no,sí,,12,0,995,2,2,0,0,0,0,0
+TikTok,TT-236,2026-12-09,Video,Resto,no,sí,,272,16,15300,202,85,0,7,0,1,2
+TikTok,TT-237,2026-12-09,Fotos,Resto,no,sí,,29,2,974,1,0,1,0,0,0,0
+TikTok,TT-238,2026-12-10,Fotos,Resto,no,sí,,13,0,739,0,0,0,0,0,0,0
+TikTok,TT-239,2026-12-10,Fotos,Resto,no,sí,,20,0,593,0,1,0,0,0,0,0
+TikTok,TT-240,2026-12-11,Fotos,Resto,no,sí,,9,0,563,0,1,0,0,0,0,0
+TikTok,TT-241,2026-12-11,Video,Resto,no,sí,,4,0,268,0,0,0,0,0,0,0
+TikTok,TT-242,2026-12-11,Fotos,Somos E,no,sí,Plan de diciembre,16,0,876,1,2,0,0,0,0,0
+TikTok,TT-243,2026-12-12,Video,Resto,sí,no,Mención #SomosE,9,0,514,0,0,0,0,0,0,0
+TikTok,TT-244,2026-12-12,Fotos,Resto,no,no,,13,0,813,1,1,0,0,0,0,0
+TikTok,TT-245,2026-12-13,Video,Resto,no,no,,8,1,362,0,1,1,0,0,0,0
+TikTok,TT-246,2026-12-13,Fotos,Resto,no,no,,30,0,1558,1,3,0,0,0,0,0
+TikTok,TT-247,2026-12-14,Video,Resto,no,no,,8,0,619,0,1,0,0,0,0,0
+TikTok,TT-248,2026-12-14,Fotos,Resto,no,no,,16,1,752,0,1,0,0,0,0,0
+TikTok,TT-249,2026-12-14,Fotos,Resto,no,no,,75,4,6240,19,10,1,1,1,1,0
+TikTok,TT-250,2026-12-16,Video,Resto,no,no,,58,0,1090,12,13,0,0,0,0,0
+TikTok,TT-251,2026-12-16,Video,Resto,no,no,,62,0,2966,74,19,0,0,0,0,0
+TikTok,TT-252,2026-12-16,Fotos,Resto,no,no,,14,0,587,0,1,0,0,0,0,0
+TikTok,TT-253,2026-12-16,Fotos,Resto,no,no,,12,1,566,0,1,1,0,0,0,0
+TikTok,TT-254,2026-12-16,Video,Resto,no,no,,20,0,764,0,1,0,0,0,0,0
+TikTok,TT-255,2026-12-17,Fotos,Resto,no,no,,22,1,895,0,0,1,0,0,0,0
+TikTok,TT-256,2026-12-17,Fotos,Resto,no,no,,21,0,848,1,1,0,0,0,0,0
+TikTok,TT-257,2026-12-21,Fotos,Resto,no,no,,14,0,406,0,0,0,0,0,0,0
+TikTok,TT-258,2026-12-21,Fotos,Resto,no,no,,11,1,273,0,0,0,1,0,0,0
